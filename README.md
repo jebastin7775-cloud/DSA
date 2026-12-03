@@ -1,0 +1,69 @@
+💻 Data Structures and Algorithms in C++
+
+Welcome to my DSA repository!
+
+This repository documents my journey of learning Data Structures and Algorithms (DSA) using C++. It contains my practice programs, implementations, and problem-solving exercises, organized topic-wise.
+
+My goal is to strengthen my programming fundamentals, develop logical thinking, and improve my problem-solving skills.
+
+📚 Topics Covered
+
+No.| Topic| Status
+01| Basic C++| 🔄 In Progress
+02| Arrays| 🔄 In Progress
+03| Strings| 🔄 In Progress
+04| Vectors| 🔄 In Progress
+05| Searching Algorithms| ⏳ Upcoming
+06| Sorting Algorithms| ⏳ Upcoming
+07| Recursion| ⏳ Upcoming
+08| Pointers| ⏳ Upcoming
+09| Linked Lists| ⏳ Upcoming
+10| Stacks & Queues| ⏳ Upcoming
+11| Trees & Graphs| ⏳ Upcoming
+12| Dynamic Programming| ⏳ Upcoming
+
+📁 Repository Structure
+
+DSA/
+│
+├── 1_Basic/
+│   ├── intro.cpp
+│   ├── operators.cpp
+│   ├── conditional_statement.cpp
+│   ├── loop.cpp
+│   ├── function.cpp
+│   ├── pattern.cpp
+│   └── pract_que.cpp
+│
+├── 2_Array/
+│
+├── 3_String/
+│
+└── 4_Vectors/
+
+🛠️ Language & Tools
+
+- Language: C++
+- IDE: Visual Studio Code
+- Compiler: GCC (g++)
+- Version Control: Git & GitHub
+
+🎯 Learning Goals
+
+- Build strong programming fundamentals.
+- Understand important DSA concepts.
+- Develop logical and analytical thinking.
+- Practise solving coding problems.
+- Prepare for technical interviews and software engineering internships.
+
+📈 Progress
+
+This repository is continuously updated as I learn new concepts and solve more problems.
+
+Every program represents another step in my journey towards becoming a better programmer.
+
+---
+
+Learning consistently. Practising daily. Growing one problem at a time. 🚀
+
+This is a learning repository, and the journey is still in progress.
