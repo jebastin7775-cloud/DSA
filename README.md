@@ -45,9 +45,10 @@ DSA/
 │   ├── reverse_array.cpp
 │   └── unique_value.cpp
 │
-├── 3_String/
+├── 4_Vectors/
+│   └── 1_intro.cpp
 │
-└── 4_Vectors/
+└── README.md
 ```
 
 🛠️ Language & Tools
