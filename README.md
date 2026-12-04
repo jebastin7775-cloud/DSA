@@ -1,4 +1,4 @@
-💻 Data Structures and Algorithms in C++
+# 💻 Data Structures and Algorithms in C++
 
 Welcome to my DSA repository!
 
