@@ -39,6 +39,11 @@ DSA/
 │   └── pract_que.cpp
 │
 ├── 2_Array/
+│   ├── 1.Intro.cpp
+│   ├── intersection_array.cpp
+│   ├── linear_search.cpp
+│   ├── reverse_array.cpp
+│   └── unique_value.cpp
 │
 ├── 3_String/
 │
