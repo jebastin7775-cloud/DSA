@@ -23,16 +23,18 @@ My goal is to strengthen my programming fundamentals, develop logical thinking, 
 | 11 | Trees & Graphs | — | ⏳ Upcoming |
 | 12 | Dynamic Programming | — | ⏳ Upcoming |
 
-📁 Repository Structure
+## 📁 Repository Structure
 
+```text
 DSA/
 │
 ├── 1_Basic/
-│   ├── intro.cpp
-│   ├── operators.cpp
+│   ├── binary.cpp
 │   ├── conditional_statement.cpp
-│   ├── loop.cpp
 │   ├── function.cpp
+│   ├── intro.cpp
+│   ├── loop.cpp
+│   ├── operators.cpp
 │   ├── pattern.cpp
 │   └── pract_que.cpp
 │
@@ -41,6 +43,7 @@ DSA/
 ├── 3_String/
 │
 └── 4_Vectors/
+```
 
 🛠️ Language & Tools
 
