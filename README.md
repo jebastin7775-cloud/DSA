@@ -70,6 +70,9 @@ DSA/
 - `intersection_array.cpp` — Finding common elements between two arrays
 - `unique_value.cpp` — Finding unique elements in an array
 
+### `4_Vectors/`
+- `1_intro.cpp` — Introduction to `std::vector` and dynamic arrays
+
 🛠️ Language & Tools
 
 - Language: C++
