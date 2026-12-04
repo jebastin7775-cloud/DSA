@@ -82,14 +82,14 @@ g++ 1_Basic/intro.cpp -o intro.exe
 ./intro.exe
 ```
 
-🛠️ Language & Tools
+## 🛠️ Language & Tools
 
-- Language: C++
-- IDE: Visual Studio Code
-- Compiler: GCC (g++)
-- Version Control: Git & GitHub
+- **Language:** C++
+- **IDE:** Visual Studio Code
+- **Compiler:** GCC (`g++`)
+- **Version Control:** Git & GitHub
 
-🎯 Learning Goals
+## 🎯 Learning Goals
 
 - Build strong programming fundamentals.
 - Understand important DSA concepts.
@@ -97,7 +97,7 @@ g++ 1_Basic/intro.cpp -o intro.exe
 - Practise solving coding problems.
 - Prepare for technical interviews and software engineering internships.
 
-📈 Progress
+## 📈 Progress
 
 This repository is continuously updated as I learn new concepts and solve more problems.
 
