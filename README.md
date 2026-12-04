@@ -51,6 +51,18 @@ DSA/
 └── README.md
 ```
 
+## 📂 Topic Breakdown
+
+### `1_Basic/`
+- `intro.cpp` — Basic C++ syntax, variables, data types, and input/output
+- `operators.cpp` — Arithmetic, relational, logical, and bitwise operators
+- `conditional_statement.cpp` — `if`, `else if`, `else`, and conditional branching
+- `loop.cpp` — `for`, `while`, and `do-while` loops
+- `function.cpp` — Function definitions, parameters, and return values
+- `pattern.cpp` — Nested loop pattern printing problems
+- `pract_que.cpp` — Practice problems on basic C++ concepts
+- `binary.cpp` — Decimal and binary number system conversions
+
 🛠️ Language & Tools
 
 - Language: C++
