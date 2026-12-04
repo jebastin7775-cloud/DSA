@@ -63,6 +63,13 @@ DSA/
 - `pract_que.cpp` — Practice problems on basic C++ concepts
 - `binary.cpp` — Decimal and binary number system conversions
 
+### `2_Array/`
+- `1.Intro.cpp` — Array declaration, initialization, and traversal
+- `linear_search.cpp` — Searching for an element using linear search
+- `reverse_array.cpp` — Reversing an array in place
+- `intersection_array.cpp` — Finding common elements between two arrays
+- `unique_value.cpp` — Finding unique elements in an array
+
 🛠️ Language & Tools
 
 - Language: C++
