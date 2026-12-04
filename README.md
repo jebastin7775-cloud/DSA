@@ -73,6 +73,15 @@ DSA/
 ### `4_Vectors/`
 - `1_intro.cpp` — Introduction to `std::vector` and dynamic arrays
 
+## ⚙️ How to Compile & Run
+
+Compile any C++ file from the repository root using `g++`:
+
+```bash
+g++ 1_Basic/intro.cpp -o intro.exe
+./intro.exe
+```
+
 🛠️ Language & Tools
 
 - Language: C++
