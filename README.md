@@ -6,21 +6,22 @@ This repository documents my journey of learning Data Structures and Algorithms 
 
 My goal is to strengthen my programming fundamentals, develop logical thinking, and improve my problem-solving skills.
 
-📚 Topics Covered
+## 📚 Topics Covered
 
-No.| Topic| Status
-01| Basic C++| 🔄 In Progress
-02| Arrays| 🔄 In Progress
-03| Strings| 🔄 In Progress
-04| Vectors| 🔄 In Progress
-05| Searching Algorithms| ⏳ Upcoming
-06| Sorting Algorithms| ⏳ Upcoming
-07| Recursion| ⏳ Upcoming
-08| Pointers| ⏳ Upcoming
-09| Linked Lists| ⏳ Upcoming
-10| Stacks & Queues| ⏳ Upcoming
-11| Trees & Graphs| ⏳ Upcoming
-12| Dynamic Programming| ⏳ Upcoming
+| No. | Topic | Folder | Status |
+| --- | --- | --- | --- |
+| 01 | Basic C++ | `1_Basic/` | 🔄 In Progress |
+| 02 | Arrays | `2_Array/` | 🔄 In Progress |
+| 03 | Strings | — | ⏳ Upcoming |
+| 04 | Vectors | `4_Vectors/` | 🔄 In Progress |
+| 05 | Searching Algorithms | — | ⏳ Upcoming |
+| 06 | Sorting Algorithms | — | ⏳ Upcoming |
+| 07 | Recursion | — | ⏳ Upcoming |
+| 08 | Pointers | — | ⏳ Upcoming |
+| 09 | Linked Lists | — | ⏳ Upcoming |
+| 10 | Stacks & Queues | — | ⏳ Upcoming |
+| 11 | Trees & Graphs | — | ⏳ Upcoming |
+| 12 | Dynamic Programming | — | ⏳ Upcoming |
 
 📁 Repository Structure
 
