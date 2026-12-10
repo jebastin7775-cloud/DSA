@@ -28,7 +28,7 @@ int main(){
     cout << "Enter the number : ";
     cin >> n;
 
-    //cout << "The binary representation is : " << binary(n);
+    cout << "The binary representation is : " << binary(n);
     cout << "The decimal representation is : " << decimal(n);
 
 
