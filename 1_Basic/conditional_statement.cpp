@@ -2,6 +2,7 @@
 using namespace std;
 
 int main(){
+    //if-else if-else Statements
     //1.Senior Citizen Checker 
     // int age;
     // cout << "Enter your age : ";
@@ -36,8 +37,9 @@ int main(){
     // }
 
     //Ternary Statements
-    int n=12;
-    cout << ((n % 2 == 0)? "Even" : "Odd") << endl; 
+    //3.Even or Odd
+    // int n=12;
+    // cout << ((n % 2 == 0)? "Even" : "Odd") << endl;
 
     return 0;
 }

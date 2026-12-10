@@ -31,8 +31,8 @@ int main(){
     // cout << "The min of two numbers is : " << min << endl;
 
     //Logical Operators
-    int logi = (3>5) && (3 < 7);
-    cout << logi;
+    // int logi = (3>5) && (3 < 7);
+    // cout << logi;
 
     return 0;
 }

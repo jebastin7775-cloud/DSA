@@ -55,7 +55,7 @@ int main(){
     // }
 
     //Factorial of N numbers 
-     int n;
+    int n;
     cout << "Enter the number : ";
     cin >> n;
 
