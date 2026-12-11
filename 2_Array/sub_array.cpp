@@ -23,7 +23,7 @@ void max_sub(int arr[], int n){
         }
         cout << endl;
     }
-    cout <<  maxSum << endl;
+    cout << "The maxmium sum of sub arrays : " <<  maxSum << endl;
 }
 
 
@@ -38,7 +38,7 @@ int main(){
     }
     cout << "The sub arrays : " << endl;
     sub_array(arr, n);
-    cout << "The maxmium sum of sub arrays : ";
+    
     max_sub(arr, n);
     return 0;
 }
